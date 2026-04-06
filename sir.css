@@ -5,7 +5,7 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  height: fit-content;
 }
 h3{
   font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -61,7 +61,7 @@ h1{
 #question {
   font-size: 18px;
   margin-bottom: 20px;
-  height: 30px;
+  height: fit-content;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   font-weight: 600;
   font-size: 20px;
@@ -83,9 +83,11 @@ h1{
 }
 
 .answers button:hover {
- background:rgb(49, 48, 49) ;
- border: 1px solid rgb(219, 216, 13);
- color: azure;
+  background:rgb(49, 48, 49) ;
+  border: 1px solid rgb(219, 216, 13);
+  color: azure;
+  transform: translateY(-5px);
+  transition: ease-out 1s;
 }
 
 .answers{
@@ -103,6 +105,14 @@ button{
   margin-top: 15px;
   padding: 10px;
   width: 100%;
+  background-color: rgb(18, 210, 228);
+}
+#next-btn:hover{
+  border: 2px solid rgb(26, 108, 156);
+  background-color: rgb(0, 255, 234);
+  border-radius: 30px;
+  transform: translateY(-10px);
+  transition: ease-out 5s;
 }
 
 .hidden {
@@ -123,17 +133,109 @@ a{
   body{
     width: 100%;
   }
+
   h3{
-    font-size: 60px;
+    font-size: 70px;
   }
   span{
     font-size: 40px;
   }
   .info{
-    font-size: 30px;
+    font-size: 40px;
     width: 80%;
+    color: rgb(29, 28, 32);
+    text-shadow: 2px 2px 2px rgb(77, 77, 77);
   }
   .quiz-container{
     width: 80%;
+    min-height: 40vh;
+  }
+  h1{
+    font-size: 50px;
+  }
+  #standard{
+    font-size: 40px;
+    height: fit-content;
+    margin: 20px;
+  }
+  #question{
+    font-size: 40px;
+    height: fit-content;
+  }
+
+  .answers button{
+    font-size: 40px;
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+  }
+
+  #next-btn{
+    font-size: 40px;
+    height: 80px;
+    background-color: rgb(22, 198, 214);
+  }
+
+  #next-btn:active{
+    border: 2px solid rgb(26, 108, 156);
+    background-color: rgb(27, 211, 150);
+    border-radius: 30px;
+    transform: translateY(-10px);
+    transition: ease-out 5s;
+  }
+}
+@media screen and (min-width: 375px){
+  body{
+    width: 100%;
+  }
+
+  h3{
+    font-size: 70px;
+  }
+  span{
+    font-size: 40px;
+  }
+  .info{
+    font-size: 40px;
+    width: 80%;
+    color: rgb(29, 28, 32);
+    text-shadow: 2px 2px 2px rgb(77, 77, 77);
+  }
+  .quiz-container{
+    width: 80%;
+    min-height: fit-content;
+  }
+  h1{
+    font-size: 50px;
+  }
+  #standard{
+    font-size: 40px;
+    height: fit-content;
+    margin: 20px;
+  }
+  #question{
+    font-size: 40px;
+    height: fit-content;
+  }
+
+  .answers button{
+    font-size: 40px;
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+  }
+  #next-btn{
+    font-size: 40px;
+    height: 80px;
+    background-color: rgb(22, 198, 214);
+  }
+  #next-btn:active{
+    border: 2px solid rgb(26, 108, 156);
+    background-color: rgb(27, 211, 150);
+    border-radius: 30px;
+    transform: translateY(-10px);
+    transition: ease-out 5s;
   }
 }

@@ -168,7 +168,7 @@ function showScore() {
   nextBtn.style.display = "none";
 
   scoreEl.classList.remove("hidden");
-  scoreEl.textContent = `Your Score:  ${score}Well done!👏/${questions.length}`;
+  scoreEl.textContent = `Your Score:  ${score}/${questions.length} Well done!👏`;
 }
 
 loadQuestion();

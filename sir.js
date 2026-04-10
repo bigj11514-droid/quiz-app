@@ -20,7 +20,7 @@ const questions = [
     correct: 1
   },
   {
-    question: "Select the number name for 325🤔",
+    question: "Select the number name for 225🤔",
     answers: ["Two hundred and twenty and five", "Two hundred and twenty fives", "Two hundreds and twenty five", ],
     correct: 2
   },
@@ -106,7 +106,7 @@ const questions = [
   },
   {
     question: "choose the correct question🤔",
-    answers: ["Are yo going?","Are you going","Are you going?" ],
+    answers: ["Are you going!","Are you going.","Are you going?" ],
     correct: 2
   },
   {

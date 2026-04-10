@@ -128,6 +128,7 @@ a{
   color: rgb(47, 11, 250);
   font-size: 30px;
 }
+
 /* mobile responsive */
 @media screen and (min-width: 320px){
   body{
@@ -237,5 +238,8 @@ a{
     border-radius: 30px;
     transform: translateY(-10px);
     transition: ease-out 5s;
+  }
+  #score{
+    font-size: 40px;
   }
 }
